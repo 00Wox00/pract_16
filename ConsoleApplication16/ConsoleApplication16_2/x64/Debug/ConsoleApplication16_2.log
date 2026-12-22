@@ -1,0 +1,3 @@
+﻿  ConsoleApplication16_2.cpp
+C:\Users\sasha\source\repos\ConsoleApplication16\ConsoleApplication16_2\ConsoleApplication16_2.cpp(228,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  ConsoleApplication16_2.vcxproj -> C:\Users\sasha\source\repos\ConsoleApplication16\x64\Debug\ConsoleApplication16_2.exe
